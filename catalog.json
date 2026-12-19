@@ -1,0 +1,261 @@
+{
+  "format": 1,
+  "serial": 1,
+  "issued": "2026-12-18",
+  "entries": [
+    {
+      "id": "gemma-4-26b",
+      "name": "Gemma 4 26B",
+      "maker": "Google",
+      "kind": "model",
+      "licence": "Apache 2.0",
+      "trained_to": "2025-01",
+      "trained_to_source": "https://ai.google.dev/gemma/docs/core/model_card_4",
+      "good_for": [
+        "writing",
+        "summaries",
+        "learning"
+      ],
+      "okay_for": [
+        "code"
+      ],
+      "can_do": [
+        {
+          "task": "Answer questions and explain things",
+          "example": "Why is the sky blue, but red at sunset?"
+        },
+        {
+          "task": "Summarise text you paste in",
+          "example": "Summarise this in three short paragraphs: (paste your text)"
+        },
+        {
+          "task": "Help you learn something",
+          "example": "Explain compound interest simply, then ask me a question to check."
+        },
+        {
+          "task": "Argue the other side",
+          "example": "Give me the strongest honest case against working from home."
+        },
+        {
+          "task": "Come up with ideas",
+          "example": "Give me 12 cheap ways for neighbours to meet."
+        },
+        {
+          "task": "Write and rewrite",
+          "example": "Make this email shorter and friendlier: (paste your email)"
+        },
+        {
+          "task": "Write and explain small pieces of code",
+          "example": "Write a Swift function that turns 3725 seconds into 1:02:05."
+        }
+      ],
+      "cannot_do_yet": [
+        {
+          "task": "Search the web",
+          "needs": "online"
+        },
+        {
+          "task": "Open files",
+          "needs": "files"
+        },
+        {
+          "task": "Listen or speak",
+          "needs": "voice"
+        }
+      ],
+      "why": "The stronger of your two models. Good at writing, summaries and learning.",
+      "trade_off": "Needs about 16 GB of free memory, so big apps may have to close. Knowledge stops at January 2025.",
+      "ratings": {
+        "capable": 4,
+        "open": 4,
+        "code": 3
+      },
+      "versions": [
+        {
+          "id": "4bit",
+          "name": "standard, 4-bit",
+          "summary": "Google’s release made to be stored in 4 bits, so little quality is lost.",
+          "revision": 1,
+          "changes": null,
+          "folder": "gemma-4-26B-A4B-it-qat-4bit",
+          "repo": "mlx-community/gemma-4-26B-A4B-it-qat-4bit",
+          "commit": "0e3cbab38ce568cf6e23543010d08d03b731910c",
+          "memory_needed": 17179869184,
+          "memory_held": 16106127360,
+          "files": [
+            {
+              "path": "chat_template.jinja",
+              "size": 16934,
+              "sha256": "94899c0f917d93f6fe81c95744d1e8ddab2d21d39228d2e4aec1fb2a25bff413"
+            },
+            {
+              "path": "config.json",
+              "size": 33376,
+              "sha256": "29910322dd085f45c8f95c6c0f1611b20f722d6f6c8394321b34817e98a972fa"
+            },
+            {
+              "path": "generation_config.json",
+              "size": 203,
+              "sha256": "b69207f9be617e982d13cc273cce6fd88c98dda99a4bdc5e2d52ffe0a0d9f0a9"
+            },
+            {
+              "path": "model-00001-of-00003.safetensors",
+              "size": 5275612587,
+              "sha256": "898863f0d5eba7153a9c9b9443aac1969809f2149e88481c725b6da40783f129"
+            },
+            {
+              "path": "model-00002-of-00003.safetensors",
+              "size": 5296718232,
+              "sha256": "2abdca76ed4a647cfe8af680908894e2709b4e1221ddbbbef1b1edb14f60e303"
+            },
+            {
+              "path": "model-00003-of-00003.safetensors",
+              "size": 5036507755,
+              "sha256": "a554f0fdb61bc9e510a5318e723a780c31434fd3e3dcdd3c16c700f835ade7b7"
+            },
+            {
+              "path": "model.safetensors.index.json",
+              "size": 176940,
+              "sha256": "5455e83705bbdd4e3702c7d4f9d49d4900e84533036628f74500538075dd5c80"
+            },
+            {
+              "path": "processor_config.json",
+              "size": 902,
+              "sha256": "1bd0d00776284f369c1eff5fb631e865dfcdca861e0b7d60dbef27fcf37436a8"
+            },
+            {
+              "path": "tokenizer.json",
+              "size": 32169626,
+              "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+            },
+            {
+              "path": "tokenizer_config.json",
+              "size": 2740,
+              "sha256": "080d9e1aff284e2f6043889cd05367966f7c7b80e025fbc0b06745e218158656"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemma-4-e4b",
+      "name": "Gemma 4 E4B",
+      "maker": "Google",
+      "kind": "model",
+      "licence": "Apache 2.0",
+      "trained_to": "2025-01",
+      "trained_to_source": "https://ai.google.dev/gemma/docs/core/model_card_4",
+      "good_for": [
+        "short questions",
+        "short summaries"
+      ],
+      "okay_for": [
+        "learning",
+        "code"
+      ],
+      "can_do": [
+        {
+          "task": "Answer questions and explain things",
+          "example": "Why is the sky blue, but red at sunset?"
+        },
+        {
+          "task": "Summarise text you paste in",
+          "example": "Summarise this in three short paragraphs: (paste your text)"
+        },
+        {
+          "task": "Help you learn something",
+          "example": "Explain compound interest simply, then ask me a question to check."
+        },
+        {
+          "task": "Come up with ideas",
+          "example": "Give me 12 cheap ways for neighbours to meet."
+        },
+        {
+          "task": "Write and rewrite",
+          "example": "Make this email shorter and friendlier: (paste your email)"
+        },
+        {
+          "task": "Write and explain small pieces of code",
+          "example": "Write a Swift function that turns 3725 seconds into 1:02:05."
+        }
+      ],
+      "cannot_do_yet": [
+        {
+          "task": "Search the web",
+          "needs": "online"
+        },
+        {
+          "task": "Open files",
+          "needs": "files"
+        },
+        {
+          "task": "Listen or speak",
+          "needs": "voice"
+        }
+      ],
+      "why": "Small and quick. Runs when memory is tight.",
+      "trade_off": "Weaker at long or difficult tasks, and at code. Knowledge stops at January 2025.",
+      "ratings": {
+        "capable": 2,
+        "open": 4,
+        "code": 1
+      },
+      "versions": [
+        {
+          "id": "4bit",
+          "name": "standard, 4-bit",
+          "summary": "The small model, stored in 4 bits.",
+          "revision": 1,
+          "changes": null,
+          "folder": "gemma-4-e4b-it-4bit",
+          "repo": "mlx-community/gemma-4-e4b-it-4bit",
+          "commit": "475b9088d29754a3379866cf5aeb6b41acd313c2",
+          "memory_needed": 5368709120,
+          "memory_held": 4294967296,
+          "files": [
+            {
+              "path": "chat_template.jinja",
+              "size": 17336,
+              "sha256": "2f1b4d75d067bae3fe44e676721c7f077d243bc007156cb9c2f8b5836613d082"
+            },
+            {
+              "path": "config.json",
+              "size": 6628,
+              "sha256": "780ccb3a514a5f1ced161d383f948fc22eca9b84b752ca19494f625bd9bad7a6"
+            },
+            {
+              "path": "generation_config.json",
+              "size": 208,
+              "sha256": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de"
+            },
+            {
+              "path": "model.safetensors",
+              "size": 5146800534,
+              "sha256": "932b8271fc3fe65adcc78b96c10c6268bbfb13e8f67d1358727c0d6ee97e1eff"
+            },
+            {
+              "path": "model.safetensors.index.json",
+              "size": 240961,
+              "sha256": "f8accac59ee7efe87e0c298c854610b262c3cadd477407503147c71209ff0093"
+            },
+            {
+              "path": "processor_config.json",
+              "size": 1316,
+              "sha256": "de3e580aebdc98272d4c4547daffe6525fcbae18a83a0e0bcf0d7444d4ee6f37"
+            },
+            {
+              "path": "tokenizer.json",
+              "size": 32169626,
+              "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+            },
+            {
+              "path": "tokenizer_config.json",
+              "size": 2740,
+              "sha256": "080d9e1aff284e2f6043889cd05367966f7c7b80e025fbc0b06745e218158656"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
